@@ -1,5 +1,5 @@
 <div align="center">
 
-<img src="./pastel-waves.svg" alt="Animated pastel pink, lavender, and cyan waves made of square tiles" width="100%" />
+<img src="./curling-wave.svg" alt="Animated curling ocean wave in a side view, made of blue, aqua, and white tiles" width="100%" />
 
 </div>
