@@ -1,5 +1,5 @@
 <div align="center">
 
-<img src="./starry-night.svg" alt="Animated starry night pixel art made of colorful square tiles" width="100%" />
+<img src="./pastel-waves.svg" alt="Animated pastel pink, lavender, and cyan waves made of square tiles" width="100%" />
 
 </div>
