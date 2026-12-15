@@ -1,16 +1,46 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Rishabh665303/Rishabh665303** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9b5de5,45:f15bb5,100:fee440&height=220&section=header&text=Rishabh&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=curious%20mind%20%E2%80%A2%20creative%20builder%20%E2%80%A2%20always%20learning&descAlignY=62&descSize=16" width="100%" alt="Animated purple and pink profile banner" />
 
-Here are some ideas to get you started:
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=F15BB5&center=true&vCenter=true&width=600&lines=Building+ideas+one+commit+at+a+time;Learning+by+making+cool+things;Curiosity+is+my+favorite+superpower" alt="Animated typing text" /></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ✦ hey, I’m Rishabh ✦
+
+*Welcome to my little corner of GitHub — a space for experiments, ideas, and things I’m learning to build.*
+
+[![PROFILE](https://img.shields.io/badge/PROFILE-7B2CBF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rishabh665303) [![ALWAYS LEARNING](https://img.shields.io/badge/ALWAYS-LEARNING-F15BB5?style=for-the-badge)](#currently-exploring) [![CURIOSITY](https://img.shields.io/badge/MADE_WITH-CURIOSITY-00BBF9?style=for-the-badge)](#)
+
+</div>
+
+---
+
+## ✧ About me
+
+- 🌱 I learn best by trying things, making mistakes, and improving the next version.
+- 🧩 I like turning random ideas into small projects and experiments.
+- 🎮 Outside the editor: gaming, music, and discovering new things.
+- 💭 Current goal: keep building, keep learning, and make every project a little better.
+
+## 🪄 Currently exploring
+
+These are learning areas and tools I’m exploring — my toolkit will grow as I build:
+
+![HTML](https://img.shields.io/badge/HTML5-learning-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-learning-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-exploring-F7DF1E?style=flat-square&logo=javascript&logoColor=222) ![Git](https://img.shields.io/badge/Git-learning-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-building-181717?style=flat-square&logo=github&logoColor=white)
+
+## 🚀 What I’m about
+
+```text
+curiosity  →  experiments  →  learning  →  better ideas
+```
+
+I’m here to explore, create, and share the journey. Every project starts somewhere — this is mine.
+
+<div align="center">
+
+### 🌸 Thanks for visiting 🌸
+
+*Stay curious. Keep creating. Make something that feels like you.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:fee440,45:f15bb5,100:9b5de5&height=100&section=footer" width="100%" alt="Colorful pink and purple footer" />
+
+</div>
