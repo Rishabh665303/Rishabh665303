@@ -1,5 +1,5 @@
 <div align="center">
 
-<img src="./moving-ocean-wave.svg" alt="Animated curling ocean wave in a side view, made of blue, aqua, and white tiles" width="100%" />
+<img src="./rolling-ocean-wave.svg" alt="A side-view ocean wave whose tiled crest rises and curls as foam moves across it" width="100%" />
 
 </div>
