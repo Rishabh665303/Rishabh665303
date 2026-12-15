@@ -44,3 +44,25 @@ I’m here to explore, create, and share the journey. Every project starts somew
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:fee440,45:f15bb5,100:9b5de5&height=100&section=footer" width="100%" alt="Colorful pink and purple footer" />
 
 </div>
+
+
+---
+
+## 🐈 Pixel cat
+
+<div align="center">
+
+```text
+⬜️⬜️⬜️🟪🟪⬜️⬜️⬜️🟪🟪⬜️⬜️⬜️
+⬜️⬜️🟪🟪🟪🟪⬜️🟪🟪🟪🟪⬜️
+⬜️⬜️🟪🟪🟪🟪🟪🟪🟪🟪🟪⬜️
+⬜️⬜️🟪⬛️🟪🟪🟪🟪🟪⬛️🟪⬜️
+⬜️⬜️🟪🟪🟪🟪🩷🟪🟪🟪🟪⬜️
+⬜️⬜️⬜️🟪🟪🟪🟪🟪🟪🟪⬜️⬜️
+⬜️⬜️⬜️⬜️🟪🟪🟪🟪🟪⬜️⬜️⬜️
+⬜️⬜️⬜️⬜️⬜️🟪⬜️🟪⬜️⬜️⬜️⬜️
+```
+
+*little blocks, big cat energy* 🐾
+
+</div>
