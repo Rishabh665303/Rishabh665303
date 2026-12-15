@@ -1,8 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9b5de5,45:f15bb5,100:fee440&height=220&section=header&text=Rishabh&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=curious%20mind%20%E2%80%A2%20creative%20builder%20%E2%80%A2%20always%20learning&descAlignY=62&descSize=16" width="100%" alt="Animated purple and pink profile banner" />
+## 🐾 Rishabh’s pixel cat 🐾
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=F15BB5&center=true&vCenter=true&width=600&lines=Building+ideas+one+commit+at+a+time;Learning+by+making+cool+things;Curiosity+is+my+favorite+superpower" alt="Animated typing text" /></a>
+```text
+⬜️⬜️⬜️🟪🟪⬜️⬜️⬜️🟪🟪⬜️⬜️⬜️
+⬜️⬜️🟪🟪🟪🟪⬜️🟪🟪🟪🟪⬜️
+⬜️⬜️🟪🟪🟪🟪🟪🟪🟪🟪🟪⬜️
+⬜️⬜️🟪⬛️🟪🟪🟪🟪🟪⬛️🟪⬜️
+⬜️⬜️🟪🟪🟪🟪🩷🟪🟪🟪🟪⬜️
+⬜️⬜️⬜️🟪🟪🟪🟪🟪🟪🟪⬜️⬜️
+⬜️⬜️⬜️⬜️🟪🟪🟪🟪🟪⬜️⬜️⬜️
+⬜️⬜️⬜️⬜️⬜️🟪⬜️🟪⬜️⬜️⬜️⬜️
+```
 
 ### ✦ hey, I’m Rishabh ✦
 
@@ -40,29 +49,5 @@ I’m here to explore, create, and share the journey. Every project starts somew
 ### 🌸 Thanks for visiting 🌸
 
 *Stay curious. Keep creating. Make something that feels like you.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:fee440,45:f15bb5,100:9b5de5&height=100&section=footer" width="100%" alt="Colorful pink and purple footer" />
-
-</div>
-
-
----
-
-## 🐈 Pixel cat
-
-<div align="center">
-
-```text
-⬜️⬜️⬜️🟪🟪⬜️⬜️⬜️🟪🟪⬜️⬜️⬜️
-⬜️⬜️🟪🟪🟪🟪⬜️🟪🟪🟪🟪⬜️
-⬜️⬜️🟪🟪🟪🟪🟪🟪🟪🟪🟪⬜️
-⬜️⬜️🟪⬛️🟪🟪🟪🟪🟪⬛️🟪⬜️
-⬜️⬜️🟪🟪🟪🟪🩷🟪🟪🟪🟪⬜️
-⬜️⬜️⬜️🟪🟪🟪🟪🟪🟪🟪⬜️⬜️
-⬜️⬜️⬜️⬜️🟪🟪🟪🟪🟪⬜️⬜️⬜️
-⬜️⬜️⬜️⬜️⬜️🟪⬜️🟪⬜️⬜️⬜️⬜️
-```
-
-*little blocks, big cat energy* 🐾
 
 </div>
